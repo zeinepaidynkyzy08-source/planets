@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Planets App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>THE PLANETS</h2>
+    <div class="nav-links">
+        <button onclick="changePlanet('mercury')">MERCURY</button>
+        <button onclick="changePlanet('venus')">VENUS</button>
+        <button onclick="changePlanet('earth')">EARTH</button>
+        <button onclick="changePlanet('mars')">MARS</button>
+        <button onclick="changePlanet('jupiter')">JUPITER</button>
+        <button onclick="changePlanet('saturn')">SATURN</button>
+        <button onclick="changePlanet('uranus')">URANUS</button>
+        <button onclick="changePlanet('neptune')">NEPTUNE</button>
+    </div>
+</nav>
+
+<main>
+    <div class="planet-section">
+        <img id="planet-img" src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="planet">
+        
+        <div class="info">
+            <h1 id="name">EARTH</h1>
+            <p id="description">Click on a planet to load data</p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div>Rotation: <span id="rotation"></span></div>
+        <div>Revolution: <span id="revolution"></span></div>
+        <div>Radius: <span id="radius"></span></div>
+        <div>Gravity: <span id="gravity"></span></div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
